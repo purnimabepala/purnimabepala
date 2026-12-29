@@ -1,3 +1,4 @@
+
 <!-- ==================== HERO BANNER ==================== -->
 
 <div align="center">
@@ -124,35 +125,27 @@ An AI-powered conversational chatbot that integrates the Google Gemini API to ge
 
 ---
 
-### 🍷 Wine Quality Prediction
+### 🏠 Hyderabad House Price Prediction
 
-A machine learning application that predicts red wine quality based on physicochemical properties using a Random Forest classifier. Features an interactive Streamlit interface for real-time predictions.
+A machine learning application designed to estimate residential property prices in Hyderabad using property characteristics such as location, area, bedrooms, and furnishing status.
 
 **Domain:** Machine Learning | Predictive Analytics
 
-**Technologies:** Python, Pandas, NumPy, Scikit-learn, Random Forest, Streamlit
+**Technologies:** Python, Pandas, Scikit-learn, Streamlit
 
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-7B2CBF?style=flat-square)
-![Random Forest](https://img.shields.io/badge/Random_Forest-9D4EDD?style=flat-square)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-
-<!-- Add Wine Quality Prediction GitHub repository link here -->
+<!-- Add the exact project repository and live demo URLs here when available. -->
 
 ---
 
-### 🎓 College Digital Permission System
+### 🎓 Digital Permission System
 
-A digital permission management system designed to streamline student permission requests and approval workflows within educational institutions.
-
-Contributed to the frontend development of the Approver Console, including dashboards, pending requests, request review interfaces, and approval workflows.
+A college permission management system designed to streamline student permission requests and approval workflows. Contributed to the frontend approver console, including dashboards, pending requests, and request review interfaces.
 
 **Domain:** Full Stack Development | Education Technology
 
 **Technologies:** React.js, shadcn/ui
 
-**Role:** Frontend Developer — Approver Console
-
-[![View Project](https://img.shields.io/badge/View_Project-7B2CBF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Charan4311/College-Digital-Permission)
+<!-- Add the project repository URL here when available and authorized for public sharing. -->
 
 ---
 
