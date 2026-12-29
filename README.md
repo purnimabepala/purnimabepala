@@ -2,11 +2,15 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F5F3FF,50:A78BFA,100:6D28D9&height=220&section=header&text=Bepala%20Purnima&fontSize=48&fontColor=24104F&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20ML%20Developer%20%7C%20Full%20Stack%20Developer&descAlignY=60&descSize=18"/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F5F3FF,50:A78BFA,100:6D28D9&height=220&section=header&text=Bepala%20Purnima&fontSize=48&fontColor=2E1065&animation=fadeIn&fontAlignY=38&desc=AI%20and%20ML%20Developer%20%7C%20Full%20Stack%20Developer&descAlignY=60&descSize=18"/>
+
 
 <a href="https://github.com/purnimabepala">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6D28D9&center=true&vCenter=true&width=650&lines=AI+%26+ML+Developer;Full+Stack+Developer;Generative+AI+Enthusiast;Exploring+RAG+and+Cloud+Computing;Building+Real-World+Solutions" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6D28D9&center=true&vCenter=true&width=650&lines=AI+and+ML+Developer;Full+Stack+Developer;Generative+AI+Enthusiast;Exploring+RAG+and+Cloud+Computing;Building+Real-World+Solutions" alt="Typing SVG"/>
 </a>
+
+
 
 <br/>
 
