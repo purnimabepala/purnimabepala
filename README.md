@@ -15,6 +15,8 @@
 [![Gmail](https://img.shields.io/badge/Gmail-Contact-9D4EDD?style=for-the-badge&logo=gmail&logoColor=white)](mailto:purnimareddy0026@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-5A189A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/purnimabepala)
 
+[![Resume](https://img.shields.io/badge/Resume-View_Resume-9D4EDD?style=for-the-badge&logo=readthedocs&logoColor=white)](./Purnima_Resume.pdf)
+
 ![Profile Views](https://komarev.com/ghpvc/?username=purnimabepala&label=Profile%20Views&color=blueviolet&style=flat)
 
 </div>
